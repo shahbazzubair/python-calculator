@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0e0f22">
+  <meta name="description" content="A simple, stylish web calculator with keyboard support and friendly error handling.">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <main class="calculator" id="calculator" aria-label="Calculator">
+      <section class="display" aria-live="polite" aria-atomic="true">
+        <div class="expression" id="expression">&nbsp;</div>
+        <div class="value" id="display">0</div>
+      </section>
+
+      <div class="keys" id="keys">
+        <button class="key-fn" data-action="clear" aria-label="All clear">AC</button>
+        <button class="key-fn" data-action="backspace" aria-label="Backspace">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor"
+            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 5H9.5L3.5 12l6 7H20a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1Z"></path>
+            <path d="M12.5 9.5l5 5M17.5 9.5l-5 5"></path>
+          </svg>
+        </button>
+        <button class="key-fn" data-action="percent" aria-label="Percent">%</button>
+        <button class="key-op" data-op="/" aria-label="Divide">&divide;</button>
+
+        <button data-digit="7">7</button>
+        <button data-digit="8">8</button>
+        <button data-digit="9">9</button>
+        <button class="key-op" data-op="*" aria-label="Multiply">&times;</button>
+
+        <button data-digit="4">4</button>
+        <button data-digit="5">5</button>
+        <button data-digit="6">6</button>
+        <button class="key-op" data-op="-" aria-label="Subtract">&minus;</button>
+
+        <button data-digit="1">1</button>
+        <button data-digit="2">2</button>
+        <button data-digit="3">3</button>
+        <button class="key-op" data-op="+" aria-label="Add">+</button>
+
+        <button data-action="negate" aria-label="Toggle sign">&plusmn;</button>
+        <button data-digit="0">0</button>
+        <button data-action="decimal" aria-label="Decimal point">.</button>
+        <button class="key-equals" data-action="equals" aria-label="Equals">=</button>
+      </div>
+    </main>
+
+    <p class="hint">Use your keyboard too &middot; Enter to evaluate &middot; Esc to clear</p>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
